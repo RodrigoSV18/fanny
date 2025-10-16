@@ -1,0 +1,152 @@
+/* Estilo general */
+body {
+ background: linear-gradient(270deg, #f8b8e3, #c9c7ff, #ffd6e8);
+    background-size: 600% 600%;
+    animation: moverFondo 10s ease infinite;
+}
+
+/* Encabezado */
+header {
+  background-color: #ff85b3;
+  color: white;
+  padding: 15px 0;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+@keyframes moverFondo {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+.logo {
+  width: 70px;
+  vertical-align: middle;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffe6f0;
+}
+
+/* Sección bienvenida */
+.bienvenida {
+  text-align: center;
+  padding: 60px 20px;
+  background-image: url('../img/fondo.jpg');
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  text-shadow: 1px 1px 5px #000;
+}
+
+.bienvenida h2 {
+  font-size: 2em;
+}
+
+.button {
+    background: linear-gradient(135deg, #ff9de2, #ff69b4);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: linear-gradient(135deg, #ff69b4, #ff9de2);
+    transform: scale(1.1);
+    box-shadow: 0 0 10px #ffb6c1;
+}
+
+
+/* Sección de artistas */
+.artistas {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.galeria-artistas {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.artista {
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.artista img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.artista:hover {
+  transform: scale(1.05);
+}
+
+/* Pie de página */
+footer {
+  background-color: #ff85b3;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9em;
+}
+.galeria {
+    text-align: center;
+    padding: 30px;
+}
+
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.galeria-grid img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.galeria-grid img:hover {
+    transform: scale(1.1);
+}
+@keyframes brillo {
+    0% { text-shadow: 0 0 5px #fff, 0 0 10px #ff69b4; }
+    50% { text-shadow: 0 0 20px #fff, 0 0 30px #ffb6c1; }
+    100% { text-shadow: 0 0 5px #fff, 0 0 10px #ff69b4; }
+}
+
+header h1 {
+    animation: brillo 2s infinite;
+}
+img {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(255, 182, 193, 0.8);
+}
+
